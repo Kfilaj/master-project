@@ -1,0 +1,58 @@
+
+\subsubsection{ECMReach Task}
+\begin{itemize}
+    \item \textbf{HER+DDPG (Successful):} \\
+    \href{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/ETRAYfqnvOBKpbS32oKjFhABxgsnSP7ddx4i-c_pA5RgYQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=LpP28Z}{View ECMReach HER+DDPG Success Video}
+    
+    \item \textbf{HER+SAC (Successful):} \\
+    \href{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EYvf6uaRSJFDnJs6nI4FYoMBSYv3E0WmNZfQ-aXTpBlDnA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=hI5qyO}{View ECMReach HER+SAC Success Video}
+    
+    \item \textbf{DDPG (Failure Case):} \\
+    \href{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/Efs257VHzO9NhnR7qKmlrtABz326kodYOasoN742JCEv_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DEeSW9}{View ECMReach DDPG Failure Video}
+\end{itemize}
+
+\subsubsection{NeedleReach Task}
+\begin{itemize}
+    \item \textbf{HER+TD3 (Successful):} \\
+    \href{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EW7maV2q29hIuBhKuFkTcAYB67hrBG5idNynuhqqhyhT1A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=72xxub}{View NeedleReach HER+TD3 Success Video}
+    
+    \item \textbf{HER+SAC (Successful):} \\
+    \href{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/ERZ6UQvSYGpFra6mzS12gJcBVCULU3YXP5qe0hYMR75Ing?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rIXqWT}{View NeedleReach HER+SAC Success Video}
+\end{itemize}
+
+\subsubsection{Single-Seed Success Cases}
+\begin{itemize}
+    \item \textbf{MisOrient (HER+TD3 Successful):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EVJhPpP0cj5MjJjwJhaj6TYBwnWdO8hXJAj6utO3kFznaQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=kIAscR}
+    
+    \item \textbf{StaticTrack (HER+TD3 Successful):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/ERe_Bpyb7wxFldCCI3Hp170BClaRLI6F7y-_Ix93BQ7xbw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=25OcVt}
+\end{itemize}
+
+\subsection{Failed Learning Cases}
+
+\subsubsection{Complex Bimanual Task}
+\begin{itemize}
+    \item \textbf{BiPegTransfer (HER+TD3 Failure at 150k steps):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/Ecfhm69qggpAuS1tw47w_aUBvBKHvEly7iRzPlLM3Hx3lg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Iikdjo}
+\end{itemize}
+
+\subsubsection{Precision Needle Manipulation Tasks}
+\begin{itemize}
+    \item \textbf{NeedleRotate (HER+TD3 Failure):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EXIabsi0mnpMlaHfYOi8U6cB4dLkWqEAasRkAYhjDj4e0w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=VNhIks}
+    
+    \item \textbf{NeedleLift (HER+TD3 Failure):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EW7w20nLGLxGsN_0DSW73E8BcIqVakSKhuP32YNTcKEGrA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=o7NLfd}
+\end{itemize}
+
+\subsection{Demonstration Learning Comparison}
+
+\subsubsection{NeedlePick Task}
+\begin{itemize}
+    \item \textbf{HER+TD3 without Demonstrations (Complete Failure):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EYPg1RXbgGlDoyQ25KxZpBwBM6F1oI06Dvy2xLGvhE4IXg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=bbKkFC}
+    
+    \item \textbf{HER+TD3 with 100 Demonstrations (80\% Success):} \\
+    \url{https://liveuclac-my.sharepoint.com/:v:/g/personal/ucabkfi_ucl_ac_uk/EQZKdPAtQh1IifIB7D_5qU0BFwyTT2lzgvrTqu7dG3mMUQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=egvxFT}
+\end{itemize}

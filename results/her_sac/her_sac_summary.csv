@@ -1,0 +1,10 @@
+algorithm,task,n_seeds,final_success_mean,final_success_std,final_success_ci_lower,final_success_ci_upper,max_success_mean,max_success_std,max_success_ci_lower,max_success_ci_upper,auc_score_mean,auc_score_std,auc_score_ci_lower,auc_score_ci_upper,time_to_success_mean,time_to_success_std,time_to_success_ci_lower,time_to_success_ci_upper,success_rate_reached_threshold
+her_sac,BiPegTransfer-v0,1,0.0,0.0,,,0.0,0.0,,,0.0,0.0,,,,,,,0.0
+her_sac,ECMReach-v0,5,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.991125,0.00165595516243649,0.989068860092163,0.9931811399078371,16200.0,3193.7438845342617,12234.443199090361,20165.55680090964,1.0
+her_sac,GauzeRetrieve-v0,1,0.0,0.0,,,0.0,0.0,,,0.0,0.0,,,,,,,0.0
+her_sac,MisOrient-v0,1,0.95,0.0,,,1.0,0.0,,,0.927875,0.0,,,43000.0,0.0,,,1.0
+her_sac,NeedlePick-v0,1,0.0,0.0,,,0.0,0.0,,,0.0,0.0,,,,,,,0.0
+her_sac,NeedleReach-v0,5,1.0,0.0,1.0,1.0,1.0,0.0,1.0,1.0,0.99315,0.002563871584147674,0.9899665329579461,0.9963334670420538,9862.055591467357,1728.4431239632702,7715.909991499315,12008.201191435399,1.0
+her_sac,NeedleRegrasp-v0,1,0.0,0.0,,,0.0,0.0,,,0.0,0.0,,,,,,,0.0
+her_sac,PegTransfer-v0,1,0.0,0.0,,,0.0,0.0,,,0.0,0.0,,,,,,,0.0
+her_sac,StaticTrack-v0,1,0.85,0.0,,,0.85,0.0,,,0.817125,0.0,,,48750.0,0.0,,,1.0

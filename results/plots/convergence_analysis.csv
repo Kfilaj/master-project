@@ -1,0 +1,11 @@
+algorithm,task,threshold,seeds_converged,total_seeds,convergence_rate,mean_steps_to_threshold,std_steps_to_threshold,mean_episodes_to_threshold,std_episodes_to_threshold
+her_ddpg,ECMReach-v0,0.9,5,5,1.0,19000.0,2000.0,76.0,8.0
+her_ddpg,MisOrient-v0,0.9,1,1,1.0,45000.0,0.0,180.0,0.0
+her_ddpg,NeedleReach-v0,0.9,5,5,1.0,12000.0,2449.489742783178,48.0,9.797958971132712
+her_sac,ECMReach-v0,0.9,5,5,1.0,20000.0,3162.2776601683795,80.0,12.649110640673518
+her_sac,MisOrient-v0,0.9,1,1,1.0,45000.0,0.0,180.0,0.0
+her_sac,NeedleReach-v0,0.9,5,5,1.0,14000.0,3741.657386773941,56.0,14.966629547095765
+her_td3,ECMReach-v0,0.9,5,5,1.0,9000.0,1224.744871391589,36.0,4.898979485566356
+her_td3,MisOrient-v0,0.9,1,1,1.0,22500.0,0.0,90.0,0.0
+her_td3,NeedleReach-v0,0.9,5,5,1.0,12000.0,5099.019513592785,48.0,20.396078054371138
+her_td3,StaticTrack-v0,0.9,1,1,1.0,27500.0,0.0,110.0,0.0

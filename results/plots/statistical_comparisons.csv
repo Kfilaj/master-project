@@ -1,0 +1,13 @@
+task,algo_a,algo_b,n,mean_diff,ci_lower,ci_upper,p_value,cliffs_delta,p_adj
+ECMReach-v0,ddpg,her_ddpg,5,nan,,,0.000,0.000,0.0003999200159968006
+ECMReach-v0,ddpg,her_sac,5,nan,,,0.000,0.000,0.0003999200159968006
+ECMReach-v0,ddpg,her_td3,5,nan,,,0.000,0.000,0.0003999200159968006
+ECMReach-v0,her_ddpg,her_sac,5,-0.040,-0.09000000000000004,0.0,0.499,-0.400,0.5991601679664067
+ECMReach-v0,her_ddpg,her_td3,5,-0.040,-0.09000000000000004,0.0,0.499,-0.400,0.5991601679664067
+ECMReach-v0,her_sac,her_td3,5,0.000,0.0,0.0,1.000,0.000,1.0
+NeedleReach-v0,ddpg,her_ddpg,5,nan,,,0.000,0.000,0.0003999200159968006
+NeedleReach-v0,ddpg,her_sac,5,nan,,,0.000,0.000,0.0003999200159968006
+NeedleReach-v0,ddpg,her_td3,5,nan,,,0.000,0.000,0.0003999200159968006
+NeedleReach-v0,her_ddpg,her_sac,5,0.000,0.0,0.0,1.000,0.000,1.0
+NeedleReach-v0,her_ddpg,her_td3,5,0.000,0.0,0.0,1.000,0.000,1.0
+NeedleReach-v0,her_sac,her_td3,5,0.000,0.0,0.0,1.000,0.000,1.0

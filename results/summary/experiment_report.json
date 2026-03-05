@@ -1,0 +1,621 @@
+{
+  "experiment_metadata": {
+    "analysis_date": "2025-09-14T01:38:44.297668",
+    "algorithms": [
+      "ddpg",
+      "her_ddpg",
+      "her_sac",
+      "her_td3"
+    ],
+    "tasks": [
+      "ECMReach-v0",
+      "NeedleReach-v0",
+      "BiPegTransfer-v0",
+      "GauzeRetrieve-v0",
+      "MisOrient-v0",
+      "NeedlePick-v0",
+      "NeedleRegrasp-v0",
+      "PegTransfer-v0",
+      "StaticTrack-v0"
+    ],
+    "main_tasks": [
+      "ECMReach-v0",
+      "NeedleReach-v0"
+    ],
+    "analysis_version": "1.0"
+  },
+  "summary_statistics": {
+    "algorithms_tested": [
+      "ddpg",
+      "her_ddpg",
+      "her_sac",
+      "her_td3"
+    ],
+    "tasks_tested": [
+      "ECMReach-v0",
+      "NeedleReach-v0",
+      "BiPegTransfer-v0",
+      "GauzeRetrieve-v0",
+      "MisOrient-v0",
+      "NeedlePick-v0",
+      "NeedleRegrasp-v0",
+      "PegTransfer-v0",
+      "StaticTrack-v0"
+    ],
+    "total_experiments": 29,
+    "seeds_per_main_task": 5,
+    "seeds_per_other_task": 1
+  },
+  "performance_summary": {
+    "ddpg": {
+      "ECMReach-v0": {
+        "final_success_rate": {
+          "mean": null,
+          "std": null
+        },
+        "auc_score": {
+          "mean": null,
+          "std": null
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 5
+      },
+      "NeedleReach-v0": {
+        "final_success_rate": {
+          "mean": null,
+          "std": null
+        },
+        "auc_score": {
+          "mean": null,
+          "std": null
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 5
+      }
+    },
+    "her_ddpg": {
+      "BiPegTransfer-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "ECMReach-v0": {
+        "final_success_rate": {
+          "mean": 0.9600000000000002,
+          "std": 0.06519202405202651
+        },
+        "auc_score": {
+          "mean": 0.9525499999999999,
+          "std": 0.06184365367602405
+        },
+        "time_to_80_percent": {
+          "mean": 16378.57142857143,
+          "std": 1981.6405054828995
+        },
+        "n_seeds": 5
+      },
+      "GauzeRetrieve-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "MisOrient-v0": {
+        "final_success_rate": {
+          "mean": 0.9,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.88,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": 42500.0,
+          "std": 0.0
+        },
+        "n_seeds": 1
+      },
+      "NeedlePick-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "NeedleReach-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.992225,
+          "std": 0.0031898275815473126
+        },
+        "time_to_80_percent": {
+          "mean": 10611.255411255412,
+          "std": 2790.430992779818
+        },
+        "n_seeds": 5
+      },
+      "NeedleRegrasp-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "PegTransfer-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "StaticTrack-v0": {
+        "final_success_rate": {
+          "mean": 0.85,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.820375,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": 49285.71428571429,
+          "std": 0.0
+        },
+        "n_seeds": 1
+      }
+    },
+    "her_sac": {
+      "BiPegTransfer-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "ECMReach-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.991125,
+          "std": 0.00165595516243649
+        },
+        "time_to_80_percent": {
+          "mean": 16200.0,
+          "std": 3193.7438845342617
+        },
+        "n_seeds": 5
+      },
+      "GauzeRetrieve-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "MisOrient-v0": {
+        "final_success_rate": {
+          "mean": 0.95,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.927875,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": 43000.0,
+          "std": 0.0
+        },
+        "n_seeds": 1
+      },
+      "NeedlePick-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "NeedleReach-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.99315,
+          "std": 0.002563871584147674
+        },
+        "time_to_80_percent": {
+          "mean": 9862.055591467357,
+          "std": 1728.4431239632702
+        },
+        "n_seeds": 5
+      },
+      "NeedleRegrasp-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "PegTransfer-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "StaticTrack-v0": {
+        "final_success_rate": {
+          "mean": 0.85,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.817125,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": 48750.0,
+          "std": 0.0
+        },
+        "n_seeds": 1
+      }
+    },
+    "her_td3": {
+      "BiPegTransfer-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "ECMReach-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.9948500000000001,
+          "std": 0.001009331461909282
+        },
+        "time_to_80_percent": {
+          "mean": 7533.333333333334,
+          "std": 892.8730157319247
+        },
+        "n_seeds": 5
+      },
+      "GauzeRetrieve-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "MisOrient-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.98675,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": 20000.0,
+          "std": 0.0
+        },
+        "n_seeds": 1
+      },
+      "NeedlePick-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "NeedleReach-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.9934499999999999,
+          "std": 0.004355850950158884
+        },
+        "time_to_80_percent": {
+          "mean": 10359.170653907497,
+          "std": 4282.661560518823
+        },
+        "n_seeds": 5
+      },
+      "NeedleRegrasp-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "PegTransfer-v0": {
+        "final_success_rate": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": null,
+          "std": null
+        },
+        "n_seeds": 1
+      },
+      "StaticTrack-v0": {
+        "final_success_rate": {
+          "mean": 1.0,
+          "std": 0.0
+        },
+        "auc_score": {
+          "mean": 0.97875,
+          "std": 0.0
+        },
+        "time_to_80_percent": {
+          "mean": 20000.0,
+          "std": 0.0
+        },
+        "n_seeds": 1
+      }
+    }
+  },
+  "convergence_analysis": {
+    "ddpg": {
+      "ECMReach-v0": {
+        "final_variance": null,
+        "overall_slope": null
+      },
+      "NeedleReach-v0": {
+        "final_variance": null,
+        "overall_slope": null
+      }
+    },
+    "her_ddpg": {
+      "BiPegTransfer-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "ECMReach-v0": {
+        "final_variance": 0.0012500000000000007,
+        "overall_slope": 1.3163636363636361e-05
+      },
+      "GauzeRetrieve-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "MisOrient-v0": {
+        "final_variance": 0.0006249999999999984,
+        "overall_slope": 1.8848484848484847e-05
+      },
+      "NeedlePick-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "NeedleReach-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 1.1624242424242426e-05
+      },
+      "NeedleRegrasp-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "PegTransfer-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "StaticTrack-v0": {
+        "final_variance": 0.030624999999999996,
+        "overall_slope": 1.6606060606060606e-05
+      }
+    },
+    "her_sac": {
+      "BiPegTransfer-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "ECMReach-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 1.301818181818182e-05
+      },
+      "GauzeRetrieve-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "MisOrient-v0": {
+        "final_variance": 0.0006250000000000011,
+        "overall_slope": 1.6484848484848486e-05
+      },
+      "NeedlePick-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "NeedleReach-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 1.0084848484848484e-05
+      },
+      "NeedleRegrasp-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "PegTransfer-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "StaticTrack-v0": {
+        "final_variance": 0.009999999999999995,
+        "overall_slope": 1.6424242424242424e-05
+      }
+    },
+    "her_td3": {
+      "BiPegTransfer-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "ECMReach-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 8.709774436090225e-06
+      },
+      "GauzeRetrieve-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "MisOrient-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 1.900751879699248e-05
+      },
+      "NeedlePick-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "NeedleReach-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 9.757575757575758e-06
+      },
+      "NeedleRegrasp-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "PegTransfer-v0": {
+        "final_variance": 0.0,
+        "overall_slope": 0.0
+      },
+      "StaticTrack-v0": {
+        "final_variance": 0.0018749999999999995,
+        "overall_slope": 2.610526315789474e-05
+      }
+    }
+  },
+  "key_findings": []
+}

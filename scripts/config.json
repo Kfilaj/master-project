@@ -1,0 +1,34 @@
+{
+  "logs_path": "../logs",
+  "output_path": "../results",
+  "algorithms": ["ddpg", "her_ddpg", "her_sac", "her_td3"],
+  "tasks": null,
+  "max_steps": 1000000,
+  "confidence_level": 0.95,
+  "main_tasks": ["ECMReach-v0", "NeedleReach-v0"],
+  "other_tasks": [
+    "BiPegTransfer-v0",
+    "GauzeRetrieve-v0", 
+    "MisOrient-v0",
+    "NeedlePick-v0",
+    "NeedleRegrasp-v0",
+    "PegTransfer-v0",
+    "StaticTrack-v0"
+  ],
+  "plotting": {
+    "style": "seaborn",
+    "figsize": [10, 6],
+    "dpi": 300,
+    "colors": {
+      "ddpg": "#1f77b4",
+      "her_ddpg": "#ff7f0e",
+      "her_sac": "#2ca02c", 
+      "her_td3": "#d62728"
+    }
+  },
+  "analysis": {
+    "success_threshold": 0.8,
+    "window_size": 10,
+    "episode_steps": 50
+  }
+}
